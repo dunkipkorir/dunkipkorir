@@ -72,5 +72,19 @@ Maseno University
 - **Portfolio:** [Visit Website](https://dunkipkorir.github.io/Duncan-portfolio/)
 
 ---
+---
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dunkipkorir&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dunkipkorir&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Dunkipkorir&theme=tokyonight)
+
+</div>
+
+---
 *Building digital solutions. Exploring possibilities. Creating impact.*
